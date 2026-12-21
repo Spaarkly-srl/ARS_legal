@@ -1,6 +1,6 @@
 # AR PD METER — TERMS AND CONDITIONS OF USE
 
-*ARShades solutions* </br> *Version 1.4 — Last updated: 13 October 2026 — Effective date: 13 October 2026*
+*ARShades solutions* </br> *Version 1.5 — Last updated: 21 December 2026 — Effective date: 21 December 2026*
 
 These terms ("AR PD Meter Terms") govern your use of the **AR PD Meter** feature. They are **supplemental** to the [ARShades Services — Terms and Conditions of Use](../terms/en.md) (the "General Terms"), which are incorporated by reference and apply to AR PD Meter except as modified below. In case of conflict, these AR PD Meter Terms prevail with respect to AR PD Meter.
 
@@ -12,25 +12,23 @@ These terms ("AR PD Meter Terms") govern your use of the **AR PD Meter** feature
 
 1.3 The measurement is provided for **commercial convenience only**, to support the selection of eyewear during a digital shopping experience. It is not intended for medical, clinical or diagnostic purposes, nor for the dispensing of prescription lenses (see Section 4).
 
-## 2. ACCEPTANCE AND EXPRESS CONSENT
+## 2. ACCEPTANCE AND CAMERA USE
 
-2.1 The use of AR PD Meter requires your **express consent**, given by ticking the acceptance box (or an equivalent affirmative action) presented before the measurement starts, together with your permission for camera access.
+2.1 By selecting ‘Get started’, you accept these AR PD Meter Terms and the General Terms. Your browser handles camera permission separately.
 
-2.2 Where applicable biometric privacy laws so require (including, for United States users, the Illinois Biometric Information Privacy Act ("BIPA"), the Texas Capture or Use of Biometric Identifier Act ("CUBI") and Washington RCW 19.375), your affirmative acceptance constitutes your **written consent/release** to the capture and processing described in Section 3, given **before** any capture occurs.
+2.2 The browser needs access to the camera to take the measurement.
 
-2.3 If you do not consent, do not use AR PD Meter. You may still use the other ARShades Services, which do not require this processing.
-
-2.4 Before the measurement you are shown how your data are processed and you can read these Terms and the ARShades Privacy Policy. You may withdraw consent at any time by interrupting the measurement or revoking camera access; withdrawal does not affect processing already carried out.
+2.3 Before the measurement, you can read these Terms and the ARShades Privacy Policy. You can stop the measurement by closing it or revoking camera permission.
 
 ## 3. HOW YOUR DATA ARE PROCESSED
 
-3.1 During the measurement, your camera images are processed **on your device** to extract **derived technical data**: facial landmark coordinates, face orientation data and device information. The camera images themselves are **not transmitted to, and not stored by**, Spaarkly.
+3.1 AR PD Meter calculates pupillary distance **on your device**, with or without a card. Camera images and the facial landmarks derived from them stay on your device for the calculation.
 
-3.2 The derived technical data are transmitted, encrypted in transit, to Spaarkly's backend located in the **European Union**, where they are used **solely to compute and return your measurement**, and are **permanently deleted immediately after processing**. They are not stored beyond processing, and are never sold, leased, traded or disclosed for profit.
+3.2 Spaarkly counts each measurement for the Client's licence. The count may include a code derived from the IP address. Together with the count, Spaarkly receives the result and technical session data, to check service quality. These data do not include your name or contact details. You may separately send feedback, which is linked to the measurement count.
 
-3.3 Camera images and video streams are not retained, are not used for biometric identification and are not used to create facial templates. No facial template is created or stored, and the derived technical data are not enrolled in any database used to identify individuals. Consistently with the Privacy Policy, the derived technical data are not used to identify you, are not used for facial recognition, and are not capable, on their own, of identifying you.
+3.3 Facial landmarks are detected solely to calculate the measurement. AR PD Meter does not use this data to recognise or identify you or create or retain biometric facial templates for those purposes.
 
-3.4 Full details of the processing are provided in the [ARShades Privacy Policy](https://spaarkly-srl.github.io/ARS_legal/privacy-policy/en/) (version 5.4 or later), including the regional addenda applicable to your country.
+3.4 Full details of the processing are provided in the [ARShades Privacy Policy](https://spaarkly-srl.github.io/ARS_legal/privacy-policy/en/) (version 5.7 or later), including the regional addenda applicable to your country.
 
 ## 4. MEASUREMENT DISCLAIMER
 
@@ -70,6 +68,6 @@ These AR PD Meter Terms are drawn up in Italian, which is the authoritative text
 
 ---
 
-By ticking the acceptance box or using AR PD Meter, you acknowledge that you have read, understood and agree to be bound by these AR PD Meter Terms and by the General Terms, and you provide your express consent to the processing described in Section 3.
+By selecting ‘Get started’, you agree to be bound by these AR PD Meter Terms and the General Terms.
 
 © Spaarkly s.r.l. All rights reserved.

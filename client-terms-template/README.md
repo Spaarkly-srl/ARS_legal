@@ -52,15 +52,15 @@ Modello dei **termini di integrazione ARShades "a nome del Cliente" (white-label
 
 - Naming: sempre **"AR PD Meter"** (mai ARPDMeter, AR PD Metrics, ARShades PD Meter, "PD Meter" da solo nei testi legali).
 - Identificabilità: "dati tecnici derivati **non utilizzati per identificare l'Utente e non idonei, di per sé, a identificarlo**" — mai forme assolute ("non riconducibili all'identità", "non biometrici").
-- Flusso AR PD Meter: immagini mai trasmesse né conservate → soli dati tecnici derivati → backend Spaarkly nell'Unione Europea → cancellazione immediata dopo l'elaborazione.
+- Flusso AR PD Meter (dal 21/12/2026): la misura è calcolata sul dispositivo; immagini e punti del volto restano sul dispositivo. Spaarkly conteggia ogni misura per la licenza del Cliente e, insieme al conteggio, riceve il risultato e i dati tecnici della sessione.
 - Disclaimers: non dispositivo medico; stima indicativa; non sostituisce la misurazione di un professionista qualificato della visione; età minima 18 anni.
 - Shoot & Share: solo le foto finali selezionate dall'Utente, upload temporaneo, cancellazione al più tardi entro il giorno successivo alla sessione.
 
 ## Versionamento e propagazione
 
 - Il modello è versionato in [CHANGELOG.md](../CHANGELOG.md) (sezione "Client ARShades Integration Terms"). Le istanze generate riportano `template_version` e `generated_date` nell'intestazione.
-- A ogni bump del modello che tocca blocchi [CORE]: rigenerare le istanze dei Clienti e notificare i Clienti; se cambia il trattamento dati AR PD Meter, serve il rinnovo del consenso espresso degli utenti (v. Termini Generali §15.3–15.4).
-- Il flusso di consenso AR PD Meter (requisito §2.4 dei Termini AR PD Meter, dalla v1.4: prima della misura l'Utente vede come sono trattati i dati e può leggere Termini e Informativa; revoca sempre possibile) è attuato dal **modulo consenso ARShades**, mai da testi o task richiesti al Cliente; la sua descrizione resta leggibile nella sezione AR PD Meter del documento full.
+- A ogni bump del modello che tocca blocchi [CORE]: rigenerare le istanze dei Clienti e notificare i Clienti; se cambia un trattamento di dati AR PD Meter che richiede il consenso, serve un nuovo consenso degli utenti (v. Termini Generali §15.3–15.4).
+- L'accettazione di AR PD Meter (Termini AR PD Meter §2, dalla v1.5: «Inizia» accetta i Termini, senza casella; prima della misura l'Utente può leggere Termini e Informativa) è attuata dalla **schermata iniziale di AR PD Meter**, mai da testi o task richiesti al Cliente; la sua descrizione resta leggibile nel documento full.
 
 ## Lingua
 

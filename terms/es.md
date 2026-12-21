@@ -1,6 +1,6 @@
 # TÉRMINOS Y CONDICIONES DE USO — SERVICIOS ARSHADES
 
-*Soluciones ARShades* </br> *Versión 1.4.1 — Última actualización: 30 de octubre de 2026 — Fecha de entrada en vigor: 26 de agosto de 2026*
+*Soluciones ARShades* </br> *Versión 1.5 — Última actualización: 21 de diciembre de 2026 — Fecha de entrada en vigor: 21 de diciembre de 2026*
 
 Los presentes Términos sustituyen los **«ARShades Virtual Try-On (VTO) Service — Terms and Conditions of Use»** de 21 de marzo de 2025.
 
@@ -89,7 +89,7 @@ Los Servicios ARShades son soluciones de software de realidad aumentada desarrol
 
 6.3 Spaarkly trata además datos técnicos como información sobre el dispositivo, datos de sesión y estadísticas de uso, según lo descrito en la Política de Privacidad.
 
-6.4 Los datos tratados por la funcionalidad **AR PD Meter** siguen un flujo diferente (que incluye la transmisión de datos técnicos derivados al backend de ARShades situado en la Unión Europea) y se rigen por los Términos AR PD Meter y por la Política de Privacidad.
+6.4 AR PD Meter calcula la distancia pupilar en el dispositivo del Usuario. Los Términos AR PD Meter y la Política de Privacidad describen los datos tratados y los que Spaarkly recibe.
 
 6.5 La [Política de Privacidad](https://spaarkly-srl.github.io/ARS_legal/privacy-policy/es/) describe en detalle cómo Spaarkly recopila, utiliza y protege los datos en relación con los Servicios. Se invita al Usuario a consultarla antes de utilizar los Servicios. Al aceptar los presentes Términos, el Usuario reconoce que ha tenido la posibilidad de leerla.
 
@@ -166,7 +166,7 @@ Los Servicios ARShades son soluciones de software de realidad aumentada desarrol
 
 15.3 La continuación del uso de los Servicios por parte del Usuario después de la fecha de entrada en vigor indicada constituye la aceptación de los Términos actualizados. Cuando un Servicio recabe la aceptación mediante un mecanismo integrado en el flujo de uso, los Términos actualizados se presentarán al Usuario para una nueva aceptación. Si el Usuario no está de acuerdo con las modificaciones, deberá dejar de utilizar los Servicios.
 
-15.4 Las modificaciones que afecten al tratamiento de datos descrito en los Términos AR PD Meter no se aplicarán al Usuario hasta que este haya renovado su consentimiento expreso según lo descrito en ellos.
+15.4 Cuando un cambio afecte a un tratamiento de AR PD Meter que requiera consentimiento, el nuevo tratamiento sólo podrá comenzar tras obtener un nuevo consentimiento expreso según los Términos de AR PD Meter y la Política de Privacidad.
 
 ## 16. SUSPENSIÓN Y TERMINACIÓN
 

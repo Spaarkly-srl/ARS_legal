@@ -8,7 +8,7 @@ Human-readable versions are published via GitHub Pages at **https://spaarkly-srl
 
 ## ARShades Core Privacy Policy
 
-Current version: **5.6** — last updated **26 August 2026** (see [CHANGELOG](CHANGELOG.md)). The Italian version is the authoritative text; in case of discrepancy, the Italian version prevails.
+Current version: **5.7** — last updated **21 December 2026** (see [CHANGELOG](CHANGELOG.md)). It documents how AR PD Meter calculates the measurement on the user’s device and which information Spaarkly receives. The Italian version is the authoritative text; in case of discrepancy, the Italian version prevails.
 
 | Language | File | Raw URL (for services) |
 |---|---|---|
@@ -34,7 +34,7 @@ Limited to data processed in connection with Shopify; the ARShades end-user expe
 
 ## ARShades Services — Terms & Conditions
 
-Current version: **1.4.1** (editorial update of 30 October 2026: company details in §20) — effective **26 August 2026**. Covers ARShades Virtual Try-On, 3D Viewer, VTO Explorer, Mirror, Gateway and Campaign Catalogue; supersedes the ARShades VTO Terms and Conditions of Use dated 21 March 2025. AR PD Meter is governed by its own terms (below). The Italian version is the authoritative text; en/es/fr/de are courtesy translations.
+Current version: **1.5** — effective **21 December 2026**. The General Terms clarify how AR PD Meter measures on the device and when a change to consent-based processing requires fresh consent. Covers ARShades Virtual Try-On, 3D Viewer, VTO Explorer, Mirror, Gateway and Campaign Catalogue. AR PD Meter is also governed by its own Terms below. Italian is the authoritative text; en/es/fr/de are courtesy translations.
 
 | Language | File | Raw URL |
 |---|---|---|
@@ -46,7 +46,7 @@ Current version: **1.4.1** (editorial update of 30 October 2026: company details
 
 ## AR PD Meter — Terms & Conditions
 
-Current version: **1.3** — effective **26 August 2026**. Supplemental to the ARShades Services Terms: measurement disclaimer (indicative estimate, not a medical device, does not replace a professional measurement) and express-consent flow for the derived technical data processed on the EU backend. The Italian version is the authoritative text; en/es/fr/de are courtesy translations.
+Current version: **1.5** — effective **21 December 2026**. Supplemental to the ARShades Services Terms. It describes how the device calculates the measurement, and which information Spaarkly receives. ‘Get started’ accepts the Terms. The browser handles camera permission separately. The measurement is an indicative estimate. The Italian text is authoritative. English, Spanish, French and German are courtesy translations.
 
 | Language | File | Raw URL |
 |---|---|---|
@@ -56,7 +56,7 @@ Current version: **1.3** — effective **26 August 2026**. Supplemental to the A
 | Français | [terms-ar-pd-meter/fr.md](terms-ar-pd-meter/fr.md) | `https://raw.githubusercontent.com/Spaarkly-srl/ARS_legal/main/terms-ar-pd-meter/fr.md` |
 | Deutsch | [terms-ar-pd-meter/de.md](terms-ar-pd-meter/de.md) | `https://raw.githubusercontent.com/Spaarkly-srl/ARS_legal/main/terms-ar-pd-meter/de.md` |
 
-Estratti «in breve» (v1.0 del 13/10/2026, it/en/es/fr/de, italiano testo autentico; non sostituiscono i documenti): [terms-ar-pd-meter/summary/it.md](terms-ar-pd-meter/summary/it.md) e [privacy-policy/summary-ar-pd-meter/it.md](privacy-policy/summary-ar-pd-meter/it.md): i punti essenziali per il pannello Termini/Privacy dell'AR PD Meter, con il link al testo completo.
+Gli estratti in versione **1.1** (21/12/2026) riassumono i [Termini](terms-ar-pd-meter/summary/it.md) e l’[Informativa Privacy](privacy-policy/summary-ar-pd-meter/it.md) nel pannello del misuratore. Sono disponibili in italiano, inglese, spagnolo, francese e tedesco. Fa fede il testo italiano. L’interfaccia giapponese mostra entrambi gli estratti in inglese e rinvia all’Informativa completa in giapponese e ai Termini completi in inglese.
 
 ## Client ARShades Integration Terms — 🧩 TEMPLATE
 

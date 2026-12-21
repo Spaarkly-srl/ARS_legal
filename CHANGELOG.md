@@ -2,6 +2,16 @@
 
 ## Repository
 
+### 2026-12-21 — privacy e termini AR PD Meter: misura sul dispositivo, senza casella del consenso
+
+- Informativa comune v5.7 (it/en/fr/de/es/ja). Distinti misura sul dispositivo, conteggio per la licenza con risultato e dati tecnici della sessione, e giudizio volontario. Esplicitata la cancellazione dei dati di sessione e di conteggio entro 14 mesi.
+- Termini AR PD Meter v1.5 ed estratti v1.1 (it/en/fr/de/es). Tolto il consenso espresso con casella: «Inizia» accetta i Termini. Il browser gestisce il permesso per la fotocamera.
+- Termini Servizi ARShades v1.5 (it/en/fr/de/es). I §§6.4 e 15.4 rinviano al calcolo sul dispositivo e ai trattamenti che richiedono il consenso.
+- Aggiornamento del 21/12/2026: testo italiano corretto dopo la decisione di togliere la casella del consenso (S-PDM-2.9). Traduzioni riallineate all’italiano con traduttore, revisore e lettore indipendente; inglese completato prima delle altre lingue.
+- Versioni in vigore dal 21/12/2026, data confermata da Michele Lo Russo. Nelle traduzioni dei Termini AR PD Meter resta la parentesi «ottico, optometrista o medico oculista» del §4.3, rimessa anche in italiano come nella v1.4.
+- **Modello T&C Cliente AR PD Meter → v0.3.0** (it/en/es/fr/de): tolti casella, consenso espresso, prova del consenso e invio dei punti del volto al backend; «Inizia» accetta le Condizioni; nuova sezione «Trattamento dei dati» allineata ai Termini AR PD Meter v1.5. Aggiornati clausola breve e README del modello.
+- Il giapponese del misuratore usa gli estratti inglesi del pannello.
+
 ### 2026-11-09 — Informativa Privacy del sito web 1.2.0: modulo «Contattaci»
 - **Informativa Privacy del sito web → v1.2.0** (it/en/fr/de/es/ja): nuovo paragrafo «Messaggi dal modulo «Contattaci»» della pagina Azienda (nome e cognome, email, azienda facoltativa, argomento e messaggio; email personale ammessa; dichiarazione di lettura e link di conferma di 24 ore come per demo e prova; il messaggio arriva al team solo dopo la conferma; i messaggi non confermati sono conservati come le richieste non confermate). Base giuridica: legittimo interesse a rispondere (art. 6.1.f) oppure misure precontrattuali per chi scrive in proprio (art. 6.1.b); per i messaggi non confermati e la dichiarazione valgono le basi già indicate per demo e prova. Tabella dei tempi: le righe delle richieste valgono anche per i messaggi (12 mesi non confermati, 24 mesi confermati, come nel backend).
 - Formulazione italiana approvata da Michele Lo Russo il 09/11/2026. Traduzioni di cortesia en/fr/es/de/ja con traduttore, revisore e lettore indipendente; inglese completato prima delle altre lingue. Le altre clausole della 1.1.0 restano invariate. URL invariati.
@@ -41,6 +51,10 @@
 - Repo rinominato `privacy-policies` → `ARS_legal`; i servizi vanno ri-puntati ai nuovi URL.
 
 ## Core Privacy Policy
+
+### v5.7 — 2026-12-21 — AR PD Meter sul dispositivo
+
+- Descritto il calcolo sul dispositivo, con carta e senza carta. Le immagini e i punti del volto restano sul dispositivo. L’Informativa descrive i dati che Spaarkly riceve e l’indicatore locale per rilevare le interruzioni con carta. Le registrazioni di sessione e il registro di conteggio, incluso l’eventuale codice derivato dall’indirizzo IP, sono cancellati entro 14 mesi. Aggiornati gli addenda regionali. Testo autentico in italiano, con traduzioni in inglese, spagnolo, francese, tedesco e giapponese.
 
 ### v5.6 — 2026-08-26 — allineamento al Master ARShades Mirror
 - **Regola di cancellazione** delle foto finali da dispositivi in-store: «entro 24 ore» → «**entro il giorno successivo alla sessione**» (§4, §5 e 9 addenda regionali). Invariato il salt del Campaign Catalogue «rinnovato ogni 24 ore» (§3), che non è una retention.
@@ -131,6 +145,10 @@
 
 ## AR PD Meter — Terms & Conditions
 
+### v1.5 — 2026-12-21 — calcolo e accettazione
+
+- Il §3 descrive il calcolo sul dispositivo e i dati che Spaarkly riceve. Il §2 non richiede più il consenso espresso con casella: «Inizia» accetta i Termini. Il browser gestisce a parte il permesso per la fotocamera. Testo autentico in italiano, con traduzioni in inglese, spagnolo, francese e tedesco.
+
 ### v1.4 — 2026-10-13 — §2.4 ridotto a quello che la schermata fa
 - **§2.4**: non chiede più che il flusso di consenso mostri versione e data dei Termini e riepiloghi dati, finalità, conservazione e revoca (requisito per la UI della v1.1, giudicato da Michele un dettaglio troppo fine per i Termini). Ora dice che prima della misurazione l'Utente vede come sono trattati i suoi dati e può leggere Termini e Informativa Privacy; resta la revoca in qualsiasi momento. Origine: design delle schermate AR PD Meter del 13/10/2026 (consenso = tocco su «Inizia», pannello di lettura di Termini e Privacy dentro il contenitore).
 - Stessa riduzione nella frase corrispondente del template Cliente AR PD Meter (`client-terms-ar-pd-meter-template/full/*.md`, v0.2.3) e nei README dei due template.
@@ -160,6 +178,10 @@
 - Traduzioni: in preparazione.
 
 ## Client ARShades Integration Terms — Modello T&C Cliente
+
+### v0.3.0 — 2026-12-21 — AR PD Meter: misura sul dispositivo, senza casella del consenso
+- **Modello AR PD Meter** (`client-terms-ar-pd-meter-template/full/*.md` e `short-clause/*.md`): «Inizia» accetta le Condizioni e il browser gestisce a parte il permesso per la fotocamera. La sezione «Consenso e trattamento dei dati» diventa «Trattamento dei dati»: calcolo sul dispositivo, conteggio per la licenza del Cliente con risultato e dati tecnici della sessione, giudizio facoltativo. Tolti consenso espresso, revoca, prova del consenso, invio dei dati tecnici al backend e liberatoria per le leggi biometriche. La clausola breve non nomina il risultato.
+- Testo italiano approvato da Michele Lo Russo il 21/12/2026. Traduzioni en/es/fr/de con traduttore, revisore e lettore indipendente. Il modello Servizi VTO resta alla v0.2.2.
 
 ### v0.2.3 — 2026-10-13 — AR PD Meter: frase sul flusso di consenso
 - **AR PD Meter — full**: la frase che ricalcava il §2.4 dei Termini AR PD Meter (versione/data + riepilogo di dati, finalità, conservazione, revoca) segue la v1.4 dei Termini: prima della misurazione l'Utente vede come sono trattati i suoi dati e può leggere Condizioni e Informativa Privacy; revoca in qualsiasi momento. Il template Servizi VTO non cambia (resta v0.2.2).

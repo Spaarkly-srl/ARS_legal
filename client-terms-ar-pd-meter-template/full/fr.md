@@ -28,7 +28,7 @@ published: false
 
 **«Spaarkly»** désigne Spaarkly s.r.l. (P. IVA IT02077620769), qui développe et fournit **AR PD Meter**, la fonctionnalité ARShades décrite ci-après, et est **responsable du traitement** des données à caractère personnel traitées par cette fonctionnalité. Spaarkly n'est pas le vendeur des produits présentés, n'exploite pas de marketplace et n'est ni un opticien, ni un optométriste, ni un autre professionnel qualifié de la vision.
 
-Les présentes conditions («Conditions AR PD Meter») sont présentées à l'Utilisateur, avec la [Politique de confidentialité ARShades](https://spaarkly-srl.github.io/ARS_legal/privacy-policy/fr/), avant le lancement de la mesure. En cochant la case d'acceptation, l'Utilisateur les accepte et donne son consentement exprès au traitement décrit ci-dessous ; à défaut d'acceptation, la mesure n'est pas lancée. L'Utilisateur peut révoquer son consentement à tout moment en interrompant la mesure ou en révoquant l'accès à la caméra ; la révocation ne porte pas atteinte aux traitements déjà effectués.
+Les présentes conditions («Conditions AR PD Meter») sont présentées à l'Utilisateur, avec la [Politique de confidentialité ARShades](https://spaarkly-srl.github.io/ARS_legal/privacy-policy/fr/), avant le lancement de la mesure. En sélectionnant «Commencer», l'Utilisateur les accepte. Le navigateur gère séparément l'autorisation d'utiliser la caméra. L'Utilisateur peut interrompre la mesure en la fermant ou en retirant l'autorisation d'accéder à la caméra.
 <!-- /BLOCK ruoli -->
 
 <!-- BLOCK cos-e [CORE] -->
@@ -37,17 +37,15 @@ Les présentes conditions («Conditions AR PD Meter») sont présentées à l'Ut
 **AR PD Meter** fournit une **estimation de la distance pupillaire (PD)** de l'Utilisateur au moyen de la caméra de l'appareil et de la détection des points de repère faciaux. Il constitue une **estimation numérique préliminaire**, proposée en appui de la sélection des lunettes pendant l'expérience d'achat : **il n'est pas un dispositif médical**, il n'a pas de finalité médicale, clinique ou diagnostique et **ne remplace pas une mesure effectuée par un professionnel qualifié de la vision** (tel qu'un opticien, un optométriste ou un médecin ophtalmologiste). L'exactitude peut être influencée par l'éclairage, la qualité de la caméra, la distance, l'angle, la position du visage et les mouvements.
 <!-- /BLOCK cos-e -->
 
-<!-- BLOCK consenso-dati [CORE] -->
-## Consentement et traitement des données
+<!-- BLOCK trattamento-dati [CORE] -->
+## Traitement des données
 
-Le lancement de la mesure requiert le **consentement exprès de l'Utilisateur, donné à Spaarkly** en qualité de responsable du traitement, au moyen de la case d'acceptation présentée avant la mesure. Avant la mesure, l'Utilisateur voit comment ses données sont traitées et peut lire les présentes Conditions et la Politique de Confidentialité ARShades ; il peut retirer son consentement à tout moment en interrompant la mesure ou en révoquant l'accès à la caméra.
+AR PD Meter calcule la distance pupillaire sur l'appareil de l'Utilisateur, avec ou sans carte. Les images de la caméra et les points de repère du visage qui en sont extraits restent sur l'appareil.
 
-Le consentement est géré sous forme de **gating local in-experience** : la mesure ne se lance qu'après le consentement explicite et la révocation est toujours disponible, avec interruption immédiate du traitement en cours. Étant donné que Spaarkly n'identifie pas l'Utilisateur final, **aucune preuve du consentement rattachable à l'Utilisateur n'est conservée** : le lancement même de la mesure, subordonné au consentement, en constitue la preuve.
+Spaarkly comptabilise chaque mesure pour la licence du Client. Le comptage peut inclure un code dérivé de l'adresse IP. En même temps que le comptage, Spaarkly reçoit le résultat et les données techniques de la session, afin de vérifier la qualité du service. Ces données ne comprennent ni le nom ni les coordonnées de l'Utilisateur. L'Utilisateur peut envoyer séparément un avis, qui est associé au comptage de la mesure.
 
-Les images de la caméra sont traitées sur l'appareil de l'Utilisateur et **ne sont ni transmises à Spaarkly ni conservées par Spaarkly**. Seules des données techniques dérivées (coordonnées des points de repère faciaux, données d'orientation du visage, informations sur l'appareil) — non utilisées pour identifier l'Utilisateur et insusceptibles, à elles seules, de l'identifier — sont transmises, chiffrées, au backend de Spaarkly dans l'**Union européenne**, utilisées exclusivement pour calculer et restituer la mesure et **définitivement supprimées immédiatement après le traitement**.
-
-Lorsque les lois applicables en matière de confidentialité biométrique l'exigent, l'acceptation affirmative de l'Utilisateur constitue le consentement écrit / l'autorisation écrite au traitement décrit, donné avant toute capture. Les détails complets figurent dans la [Politique de confidentialité ARShades](https://spaarkly-srl.github.io/ARS_legal/privacy-policy/fr/), dont Spaarkly est responsable.
-<!-- /BLOCK consenso-dati -->
+Les points de repère du visage sont détectés uniquement pour calculer la mesure. AR PD Meter n'utilise pas ces données pour reconnaître ou identifier l'Utilisateur et ne crée ni ne conserve de gabarits biométriques du visage. Les détails complets figurent dans la [Politique de confidentialité ARShades](https://spaarkly-srl.github.io/ARS_legal/privacy-policy/fr/), dont Spaarkly est responsable.
+<!-- /BLOCK trattamento-dati -->
 
 <!-- BLOCK eta [CORE] -->
 ## Âge
@@ -97,4 +95,4 @@ Pour les questions relatives à AR PD Meter : **legal@spaarkly.com** ; pour la c
 
 ---
 
-En cochant la case d'acceptation ou en utilisant AR PD Meter, l'Utilisateur déclare avoir lu et compris les présentes Conditions AR PD Meter, les accepte et donne son consentement exprès au traitement décrit.
+En sélectionnant «Commencer», l'Utilisateur déclare avoir lu et compris les présentes Conditions AR PD Meter et les accepte.

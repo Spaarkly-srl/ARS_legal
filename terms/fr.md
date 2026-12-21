@@ -1,6 +1,6 @@
 # CONDITIONS GÉNÉRALES D'UTILISATION — SERVICES ARSHADES
 
-*Solutions ARShades* </br> *Version 1.4.1 — Dernière mise à jour : 30 octobre 2026 — Date d'entrée en vigueur : 26 août 2026*
+*Solutions ARShades* </br> *Version 1.5 — Dernière mise à jour : 21 décembre 2026 — Date d'entrée en vigueur : 21 décembre 2026*
 
 Les présentes Conditions remplacent les **«ARShades Virtual Try-On (VTO) Service — Terms and Conditions of Use»** du 21 mars 2025.
 
@@ -89,7 +89,7 @@ Les Services ARShades sont des solutions logicielles de réalité augmentée dé
 
 6.3 Spaarkly traite en outre des données techniques telles que des informations sur le dispositif, des données de session et des statistiques d'utilisation, comme décrit dans la Politique de Confidentialité.
 
-6.4 Les données traitées par la fonctionnalité **AR PD Meter** suivent un flux différent (qui inclut la transmission de données techniques dérivées au backend ARShades situé dans l'Union européenne) et sont régies par les Conditions AR PD Meter et par la Politique de Confidentialité.
+6.4 AR PD Meter calcule la distance pupillaire sur l’appareil de l’Utilisateur. Les Conditions AR PD Meter et la Politique de Confidentialité décrivent les données traitées et celles que Spaarkly reçoit.
 
 6.5 La [Politique de Confidentialité](https://spaarkly-srl.github.io/ARS_legal/privacy-policy/fr/) décrit en détail la manière dont Spaarkly collecte, utilise et protège les données en lien avec les Services. L'Utilisateur est invité à en prendre connaissance avant d'utiliser les Services. En acceptant les présentes Conditions, l'Utilisateur reconnaît avoir eu la possibilité de la lire.
 
@@ -166,7 +166,7 @@ Les Services ARShades sont des solutions logicielles de réalité augmentée dé
 
 15.3 La poursuite de l'utilisation des Services par l'Utilisateur après la date d'entrée en vigueur indiquée vaut acceptation des Conditions mises à jour. Lorsqu'un Service recueille l'acceptation au moyen d'un mécanisme intégré au flux d'utilisation, les Conditions mises à jour seront présentées à l'Utilisateur pour une nouvelle acceptation. Si l'Utilisateur n'accepte pas les modifications, il doit cesser d'utiliser les Services.
 
-15.4 Les modifications qui affectent le traitement des données décrit dans les Conditions AR PD Meter ne s'appliquent pas à l'Utilisateur tant que celui-ci n'a pas renouvelé son consentement exprès selon les modalités qui y sont décrites.
+15.4 Lorsqu’une modification touche un traitement d’AR PD Meter qui nécessite un consentement, le traitement modifié ne peut commencer qu’après un nouveau consentement exprès, selon les Conditions AR PD Meter et la Politique de Confidentialité.
 
 ## 16. SUSPENSION ET RÉSILIATION
 

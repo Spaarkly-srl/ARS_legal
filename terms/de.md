@@ -1,6 +1,6 @@
 # NUTZUNGSBEDINGUNGEN — ARSHADES-DIENSTE
 
-*ARShades-Lösungen* </br> *Version 1.4.1 — Zuletzt aktualisiert: 30. Oktober 2026 — Datum des Inkrafttretens: 26. August 2026*
+*ARShades-Lösungen* </br> *Version 1.5 — Zuletzt aktualisiert: 21. Dezember 2026 — Datum des Inkrafttretens: 21. Dezember 2026*
 
 Die vorliegenden Bedingungen ersetzen die **„ARShades Virtual Try-On (VTO) Service — Terms and Conditions of Use"** vom 21. März 2025.
 
@@ -89,7 +89,7 @@ Die ARShades-Dienste sind Augmented-Reality-Softwarelösungen, die von **Spaarkl
 
 6.3 Spaarkly verarbeitet ferner technische Daten wie Geräteinformationen, Sitzungsdaten und Nutzungsstatistiken, wie in der Datenschutzerklärung beschrieben.
 
-6.4 Die von der Funktion **AR PD Meter** verarbeiteten Daten folgen einem anderen Ablauf (der die Übermittlung abgeleiteter technischer Daten an das in der Europäischen Union befindliche ARShades-Backend umfasst) und unterliegen den AR PD Meter-Bedingungen und der Datenschutzerklärung.
+6.4 AR PD Meter berechnet den Pupillenabstand auf dem Gerät des Nutzers. Die AR PD Meter-Bedingungen und die Datenschutzerklärung beschreiben, welche Daten verarbeitet werden und welche Daten Spaarkly erhält.
 
 6.5 Die [Datenschutzerklärung](https://spaarkly-srl.github.io/ARS_legal/privacy-policy/de/) beschreibt im Einzelnen, wie Spaarkly im Zusammenhang mit den Diensten Daten erhebt, verwendet und schützt. Der Nutzer wird gebeten, sie vor der Nutzung der Dienste zur Kenntnis zu nehmen. Mit der Annahme der vorliegenden Bedingungen erkennt der Nutzer an, dass er die Möglichkeit hatte, sie zu lesen.
 
@@ -166,7 +166,7 @@ Die ARShades-Dienste sind Augmented-Reality-Softwarelösungen, die von **Spaarkl
 
 15.3 Die fortgesetzte Nutzung der Dienste durch den Nutzer nach dem angegebenen Datum des Inkrafttretens gilt als Annahme der aktualisierten Bedingungen. Sofern ein Dienst die Annahme über einen in den Nutzungsablauf integrierten Mechanismus einholt, werden dem Nutzer die aktualisierten Bedingungen zur erneuten Annahme vorgelegt. Ist der Nutzer mit den Änderungen nicht einverstanden, so hat er die Nutzung der Dienste einzustellen.
 
-15.4 Änderungen, die die in den AR PD Meter-Bedingungen beschriebene Datenverarbeitung betreffen, gelten für den Nutzer erst, wenn dieser seine ausdrückliche Einwilligung entsprechend der dortigen Beschreibung erneuert hat.
+15.4 Betrifft eine Änderung eine Verarbeitung von AR PD Meter, die eine Einwilligung erfordert, darf die geänderte Verarbeitung erst mit einer neuen ausdrücklichen Einwilligung gemäß den AR PD Meter-Bedingungen und der Datenschutzerklärung beginnen.
 
 ## 16. AUSSETZUNG UND BEENDIGUNG
 

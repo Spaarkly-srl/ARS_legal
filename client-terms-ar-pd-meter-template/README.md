@@ -2,7 +2,7 @@
 published: false
 ---
 
-# Client ARShades Integration Terms — AR PD Meter (v0.2.2)
+# Client ARShades Integration Terms — AR PD Meter (v0.3.0)
 
 Template white-label **AR PD Meter stand-alone**, parte del sistema *Client ARShades Integration Terms*. È il documento mostrato e **accettato nel modulo consenso ARShades a nome del Cliente, prima della misurazione** AR PD Meter.
 
@@ -23,7 +23,7 @@ Schema dei parametri e intake-checklist sono **in comune** col template Servizi 
 
 ## Punti fermi (identici ai documenti canonici)
 
-- Consenso espresso **sempre reso a Spaarkly** (titolare del trattamento), inclusa la written release BIPA/CUBI/RCW; requisito §2.4 (dalla v1.4 del 13/10/2026: prima della misura l'Utente vede come sono trattati i dati e può leggere Termini e Informativa; revoca sempre possibile) attuato dal modulo consenso. **Gating locale in-experience**: misurazione avviata solo dopo consenso esplicito, revoca sempre disponibile con interruzione immediata, **nessuna prova del consenso persistente associabile all'Utente** (Spaarkly non identifica l'utente finale). Il Cliente non accede ai dati AR PD Meter: riceve solo dati aggregati e anonimizzati.
-- Flusso dati: immagini mai trasmesse né conservate → soli dati tecnici derivati (non idonei, di per sé, a identificare l'Utente) → backend Spaarkly nell'Unione Europea → cancellazione immediata.
+- Accettazione: «Inizia» accetta le Condizioni; il browser gestisce a parte il permesso per la fotocamera. Nessuna casella e nessun consenso per la misura (decisione del 21/12/2026, S-PDM-2.9). Spaarkly è titolare del trattamento. Il Cliente non accede ai dati AR PD Meter: riceve solo dati aggregati e anonimizzati.
+- Flusso dati: la misura è calcolata sul dispositivo; immagini e punti del volto restano sul dispositivo. Spaarkly conteggia ogni misura per la licenza del Cliente e, insieme al conteggio, riceve il risultato e i dati tecnici della sessione (legittimo interesse). Il giudizio dell'Utente è facoltativo. La clausola breve non nomina il risultato, come gli estratti «in breve».
 - Disclaimers: non dispositivo medico; stima digitale preliminare; non sostituisce la misurazione di un professionista qualificato della visione; età minima 18 anni.
 - Regola prescrizioni: se `prescription_sales_enabled`, verifica professionale obbligatoria e stima mai presentata come misura definitiva.

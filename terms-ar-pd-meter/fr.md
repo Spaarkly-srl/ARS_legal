@@ -1,6 +1,6 @@
 # AR PD METER — CONDITIONS D'UTILISATION
 
-*Solutions ARShades* </br> *Version 1.4 — Dernière mise à jour : 13 octobre 2026 — Date d'entrée en vigueur : 13 octobre 2026*
+*Solutions ARShades* </br> *Version 1.5 — Dernière mise à jour : 21 décembre 2026 — Date d'entrée en vigueur : 21 décembre 2026*
 
 Les présentes conditions (les «Conditions AR PD Meter») régissent l'utilisation de la fonctionnalité **AR PD Meter** par l'Utilisateur. Elles sont **complémentaires** des [Conditions d'Utilisation — Services ARShades](../terms/fr.md) (les «Conditions Générales»), qui sont incorporées par renvoi et s'appliquent à AR PD Meter sauf dans la mesure modifiée ci-dessous. En cas de conflit, les présentes Conditions AR PD Meter prévalent en ce qui concerne AR PD Meter.
 
@@ -12,25 +12,23 @@ Les présentes conditions (les «Conditions AR PD Meter») régissent l'utilisat
 
 1.3 La mesure est fournie **aux seules fins de commodité commerciale**, afin de soutenir la sélection de lunettes lors d'une expérience d'achat numérique. Elle n'est pas destinée à des fins médicales, cliniques ou diagnostiques, ni à la fourniture de verres correcteurs (voir la Section 4).
 
-## 2. ACCEPTATION ET CONSENTEMENT EXPRÈS
+## 2. ACCEPTATION ET UTILISATION DE LA CAMÉRA
 
-2.1 L'utilisation d'AR PD Meter requiert le **consentement exprès** de l'Utilisateur, donné en cochant la case d'acceptation (ou par une action affirmative équivalente) présentée avant le démarrage de la mesure, ainsi que l'autorisation d'accès à la caméra.
+2.1 En sélectionnant « Commencer », l'Utilisateur accepte les présentes Conditions AR PD Meter et les Conditions Générales. Le navigateur gère séparément l’autorisation d’utiliser la caméra.
 
-2.2 Lorsque les lois applicables en matière de confidentialité biométrique l'exigent (y compris, pour les utilisateurs des États-Unis, l'Illinois Biometric Information Privacy Act («BIPA»), le Texas Capture or Use of Biometric Identifier Act («CUBI») et le Washington RCW 19.375), l'acceptation affirmative de l'Utilisateur vaut **consentement écrit/décharge écrite** à l'acquisition et au traitement décrits à la Section 3, donnée **avant** que toute acquisition n'ait lieu.
+2.2 Pour effectuer la mesure, le navigateur doit avoir accès à la caméra.
 
-2.3 Si l'Utilisateur ne donne pas son consentement, il ne doit pas utiliser AR PD Meter. L'Utilisateur peut néanmoins utiliser les autres Services ARShades, qui ne requièrent pas ce traitement.
-
-2.4 Avant la mesure, l'Utilisateur voit comment ses données sont traitées et peut lire les présentes Conditions et la Politique de Confidentialité ARShades. L'Utilisateur peut retirer son consentement à tout moment en interrompant la mesure ou en révoquant l'accès à la caméra ; le retrait ne porte pas atteinte aux traitements déjà effectués.
+2.3 Avant la mesure, l’Utilisateur peut lire les présentes Conditions et la Politique de Confidentialité ARShades. Il peut interrompre la mesure en la fermant ou en retirant l’autorisation d’accéder à la caméra.
 
 ## 3. COMMENT LES DONNÉES DE L'UTILISATEUR SONT TRAITÉES
 
-3.1 Pendant la mesure, les images de la caméra de l'Utilisateur sont traitées **sur le dispositif de l'Utilisateur** afin d'extraire des **données techniques dérivées** : coordonnées des points de repère faciaux, données d'orientation du visage et informations sur le dispositif. Les images de la caméra en tant que telles **ne sont pas transmises à Spaarkly ni conservées par Spaarkly**.
+3.1 AR PD Meter calcule la distance pupillaire **sur l’appareil de l’Utilisateur**, avec ou sans carte. Les images de la caméra et les points de repère du visage qui en sont extraits restent sur l’appareil pour le calcul de la mesure.
 
-3.2 Les données techniques dérivées sont transmises, chiffrées en transit, au backend ARShades situé dans l'**Union européenne**, où elles sont utilisées **exclusivement pour calculer et restituer la mesure de l'Utilisateur** et sont **définitivement supprimées immédiatement après le traitement**. Elles ne sont pas conservées au-delà du traitement et ne sont jamais vendues, données en location, échangées ou divulguées à des fins lucratives.
+3.2 Spaarkly comptabilise chaque mesure pour la licence du Client. Le comptage peut inclure un code dérivé de l’adresse IP. En même temps que le comptage, Spaarkly reçoit le résultat et les données techniques de la session, afin de vérifier la qualité du service. Ces données ne comprennent ni le nom ni les coordonnées de l’Utilisateur. L’Utilisateur peut envoyer séparément un avis, qui est associé au comptage de la mesure.
 
-3.3 Les images et les flux vidéo de la caméra ne sont pas conservés, ne sont pas utilisés à des fins d'identification biométrique et ne sont pas utilisés pour créer des gabarits faciaux. Aucun gabarit facial n'est créé ou conservé, et les données techniques dérivées ne font l'objet d'aucun enregistrement (enrollment) dans une quelconque base de données utilisée pour identifier des personnes. Conformément à la Politique de Confidentialité, les données techniques dérivées ne sont pas utilisées pour identifier l'Utilisateur, ne sont pas utilisées à des fins de reconnaissance faciale et sont insusceptibles, à elles seules, de l'identifier.
+3.3 Les points de repère du visage sont détectés uniquement pour calculer la mesure. AR PD Meter n’utilise pas ces données pour reconnaître ou identifier l’Utilisateur et ne crée ni ne conserve de gabarits biométriques du visage à ces fins.
 
-3.4 Les détails complets du traitement sont fournis dans la [Politique de Confidentialité ARShades](https://spaarkly-srl.github.io/ARS_legal/privacy-policy/fr/) (version 5.4 ou ultérieure), y compris les addenda régionaux applicables au pays de l'Utilisateur.
+3.4 Les détails complets du traitement sont fournis dans la [Politique de Confidentialité ARShades](https://spaarkly-srl.github.io/ARS_legal/privacy-policy/fr/) (version 5.7 ou ultérieure), y compris les addenda régionaux applicables au pays de l'Utilisateur.
 
 ## 4. AVERTISSEMENTS RELATIFS À LA MESURE
 
@@ -70,6 +68,6 @@ Les présentes Conditions AR PD Meter sont rédigées en langue italienne, qui c
 
 ---
 
-En cochant la case d'acceptation ou en utilisant AR PD Meter, l'Utilisateur reconnaît avoir lu et compris les présentes Conditions AR PD Meter et les Conditions Générales, accepte d'être lié par celles-ci et donne son consentement exprès au traitement décrit à la Section 3.
+En sélectionnant « Commencer », l'Utilisateur accepte d’être lié par les présentes Conditions AR PD Meter et les Conditions Générales.
 
 © Spaarkly s.r.l. Tous droits réservés.

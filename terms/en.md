@@ -1,6 +1,6 @@
 # ARSHADES SERVICES — TERMS AND CONDITIONS OF USE
 
-*ARShades solutions* </br> *Version 1.4.1 — Last updated: 30 October 2026 — Effective date: 26 August 2026*
+*ARShades solutions* </br> *Version 1.5 — Last updated: 21 December 2026 — Effective date: 21 December 2026*
 
 These Terms supersede the **"ARShades Virtual Try-On (VTO) Service — Terms and Conditions of Use"** dated 21 March 2025.
 
@@ -89,7 +89,7 @@ The ARShades Services are augmented-reality software solutions developed by **Sp
 
 6.3 We also process technical data such as device information, session data and usage statistics, as described in the Privacy Policy.
 
-6.4 Data processed by the **AR PD Meter** feature follow a different flow (including transmission of derived technical data to Spaarkly's backend in the European Union) and are governed by the AR PD Meter Terms and by the Privacy Policy.
+6.4 AR PD Meter calculates pupillary distance on your device. The AR PD Meter Terms and the Privacy Policy describe the data processed and the data Spaarkly receives.
 
 6.5 The [Privacy Policy](https://spaarkly-srl.github.io/ARS_legal/privacy-policy/en/) describes in detail how we collect, use and protect data in connection with the Services. Please review it before using the Services. By accepting these Terms you acknowledge that you have had the opportunity to read it.
 
@@ -166,7 +166,7 @@ The ARShades Services are augmented-reality software solutions developed by **Sp
 
 15.3 Your continued use of the Services after the stated effective date constitutes acceptance of the updated Terms. Where a Service collects acceptance through an in-flow mechanism, the updated Terms will be presented for renewed acceptance. If you do not agree with the changes, you must stop using the Services.
 
-15.4 Changes affecting the data processing described in the AR PD Meter Terms do not apply to you until you have renewed your express consent as described there.
+15.4 If a change affects AR PD Meter processing that requires consent, the changed processing can begin only after you give fresh express consent as set out in the AR PD Meter Terms and Privacy Policy.
 
 ## 16. SUSPENSION AND TERMINATION
 

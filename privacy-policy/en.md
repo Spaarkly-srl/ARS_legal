@@ -1,6 +1,6 @@
 # ARSHADES PRIVACY POLICY
 
-*ARShades Solutions* </br> *Last updated: 26 August 2026*
+*ARShades Solutions* </br> *Version 5.7 — Last updated: 21 December 2026*
 
 **Pursuant to** Regulation (EU) 2016/679 (“**GDPR**”), the **UK GDPR**, the **California Consumer Privacy Act (“CCPA”)** and its amendments, including the **California Privacy Rights Act (“CPRA”)**, other **U.S. state privacy laws**, including the **Virginia Consumer Data Protection Act (“VCDPA”)**, the **Colorado Privacy Act (“CPA”)**, the **Connecticut Data Privacy Act (“CTDPA”)**, the **Utah Consumer Privacy Act (“UCPA”)**, the **Montana Consumer Data Privacy Act (“MCDPA”)**, the **Oregon Consumer Privacy Act (“OCPA”)**, as well as further applicable U.S. state privacy laws, the **Illinois Biometric Information Privacy Act (“BIPA”)**, the **Texas Capture or Use of Biometric Identifier Act (“CUBI”)**, Canada’s **Personal Information Protection and Electronic Documents Act (“PIPEDA”)**, the Australian **Privacy Act**, Brazil’s **Lei Geral de Proteção de Dados (“LGPD”)**, Switzerland’s **Federal Act on Data Protection (“FADP”)**, Japan’s **Act on the Protection of Personal Information (“APPI”)**, China’s **Personal Information Protection Law (“PIPL”)**, South Africa’s **Protection of Personal Information Act (“POPIA”)**, India’s **Digital Personal Data Protection Act (“DPDP”)**, the United Arab Emirates’ **DIFC Data Protection Law**, the **Saudi Personal Data Protection Law (“PDPL”)**, the **New Zealand Privacy Act 2020**, the **Singapore Personal Data Protection Act (“PDPA”)**, the **Philippines Data Privacy Act (“DPA”)**, the **Malaysia Personal Data Protection Act (“PDPA”)** and other applicable international data-protection laws, collectively referred to as the “**International Privacy Laws**”.
 
@@ -38,7 +38,7 @@ For the purposes of this Privacy Policy, the following definitions apply:
 *  **International data transfers**: where personal data is transferred outside the **European Economic Area (EEA)**, Spaarkly ensures compliance through **Standard Contractual Clauses (SCCs)** or equivalent safeguards.
 *  **ARShades VTO**: a **virtual try-on (VTO)** solution that allows users to see how eyewear fits their face in **real-time augmented reality (AR)**. It works on **web and mobile devices** without storing biometric data.
 *  **ARShades VTO Explorer**: a photographic virtual try-on and augmented-catalogue module that allows Users to generate realistic, personalised previews of multiple eyewear products from a limited number of images captured during the session. VTO Explorer can be integrated into ARShades web, mobile, catalogue, mirror or other in-store experiences. The captured images are processed locally on the User’s device or on the device used for the experience and are not automatically uploaded to Spaarkly’s servers. Where VTO Explorer is used on a device installed in a point of sale, showroom, event venue or other public place, and the User chooses to obtain, download or share the final photos on their own device, only the final photos selected by the User may be temporarily uploaded to Spaarkly’s servers solely to make them available to the User, and are deleted as described in this Policy.
-*  **AR PD Meter**: a **pupillary distance (PD)** measurement tool that estimates the distance between the User’s pupils by means of **AR and facial-landmark detection**. Camera images and video streams are not retained, are not used for biometric identification and are not used to create facial templates. To calculate the pupillary distance, AR PD Meter may temporarily transmit derived technical data—such as facial landmarks, face orientation, device technical information and the parameters required for the calculation—to the ARShades backend located in the European Union. Such data is used solely to return the measurement result and is discarded after processing.
+*  **AR PD Meter**: a **pupillary distance (PD)** measurement tool that estimates the distance between the User’s pupils by means of **AR and facial-landmark detection**. The measurement is calculated on the user’s device, with or without a card.
 *  **ARShades Mirror**: a retail virtual try-on experience delivered through **dedicated stations (screen and camera) installed in points of sale, showrooms and event venues**, in the ARShades Mirror Showroom, Portrait and Photobooth editions, allowing users to browse virtual eyewear catalogues and try eyewear on in AR without requiring the storage of personal data.
 *  **ARShades Gateway**: a **standalone** AR platform that provides, among other things, a **virtual try-on** experience. It may optionally **use geolocation, subject to consent**, to personalise recommendations.
 *  **ARShades Campaign Catalogue**: a **public web-based** product catalogue, accessible through a dedicated URL, which showcases a brand’s eyewear products and allows Users to launch ARShades experiences such as VTO, 3D Viewer and VTO Explorer. The catalogue page does not write cookies, local storage or other identifiers to the User’s device; its use is measured in aggregated form as described in the section “Public catalogue usage-measurement data (Campaign Catalogue)”.
@@ -62,6 +62,10 @@ Such consent may be given by the data subject by ticking the relevant box at the
 
 Failure to give consent, where required, may prevent access to certain features of the Services.
 
+#### AR PD Meter
+
+The measurement is calculated on your device to provide the service you request (Article 6(1)(b) GDPR). Spaarkly counts measurements to manage licence usage and receives the result and technical session data to check service quality (legitimate interest, Article 6(1)(f) GDPR). You may choose to send feedback on your result (Article 6(1)(a) GDPR).
+
 ### b) ARShades solutions on devices installed in points of sale, showrooms or public places (ARShades Mirror)
 
 Some ARShades solutions, including ARShades Mirror, are installed on dedicated stations located in points of sale, event venues or other places accessible to the public, in order to enable the virtual try-on of eyewear.
@@ -81,13 +85,13 @@ The legal basis for the processing is:
 
 ARShades technology uses computer vision to detect faces and estimate measurements without creating or storing facial templates.
 
-ARShades uses facial-measurement software for the Virtual Try-On and AR PD Meter services. A 3D facial mesh is generated through the camera. For the Virtual Try-On, eyewear placement and rendering take place locally on the device. For AR PD Meter, the derived technical data required to calculate the pupillary distance may be temporarily transmitted to the ARShades backend located in the European Union, solely to return the measurement result.
+ARShades uses facial-measurement software for the Virtual Try-On and AR PD Meter services. A 3D facial mesh is generated through the camera. For the Virtual Try-On, eyewear placement and rendering take place locally on the device. AR PD Meter processes camera images and facial landmarks and calculates pupillary distance on the user’s device.
 
 Where an ARShades experience includes the **VTO Explorer** module, the system may ask the User to capture a limited number of images during the session. Such images are used as a stable visual reference to generate realistic previews of multiple eyewear products in the catalogue. The system may apply facial-landmark detection, adaptive facial masks, segmentation of facial areas such as skin, hair and ears, as well as local rendering techniques, in order to position the eyewear correctly and produce realistic previews.
 
 Such processing is carried out locally on the User’s device or on the device used for the experience. The images captured for personalisation and catalogue generation are not automatically uploaded to Spaarkly’s servers, are not used for facial recognition and are not used to create a biometric identifier or a persistent facial template.
 
-We do not carry out any unique identification of the User based on the facial mesh; the data is used solely to virtually position the eyewear and to provide recommendations based on facial features.
+We do not carry out any unique identification of the user based on the facial mesh. In Virtual Try-On, the data is used solely to position eyewear virtually and provide recommendations based on facial features.
 
 Unlike biometric technologies that create unique identifiers linked to individuals, our system:
 
@@ -95,19 +99,19 @@ Unlike biometric technologies that create unique identifiers linked to individua
 * does not use the measurements to identify specific persons, nor are the measurements, on their own, capable of identifying them;
 * does not use or store data for facial-recognition purposes;
 * processes the Virtual Try-On facial data locally on the User’s device, with no server-side storage;
-* for AR PD Meter, temporarily uses derived technical data on the ARShades backend solely to calculate and return the PD result, discarding it after processing.
+* for AR PD Meter, calculates pupillary distance on the user’s device, with or without a card.
 
 To use these features, the User must grant the necessary permissions for access to the camera (“Cam”) and to other hardware components—for example, the TrueDepth camera or the Depth API—and must have a compatible version of the operating system installed on their device to support the Augmented Reality experiences.
 
 The User may refuse such permissions, but doing so will make it impossible to use the service.
 
-Such data is collected locally on the User’s device, save as indicated for the AR PD Meter calculation, and is used solely in anonymous or aggregated form for development purposes and to gather statistical information on the use of ARShades.
+Facial-measurement data is collected on the user’s device. For development and statistics on the use of ARShades, it is used only in anonymous or aggregated form.
 
-#### How we collect and manage consent
+#### Camera access
 
 The **browser or the mobile operating system independently requests access to the camera** through a pop-up. Users must grant permission before the ARShades experience can operate.
 
-Users may **withdraw consent** at any time by disabling camera access in their browser or device settings.
+Users can revoke camera permission at any time in their browser or device settings.
 
 ## 3\. CATEGORIES OF PERSONAL DATA PROCESSED
 
@@ -125,7 +129,17 @@ The system calculates the following facial dimensions in real time:
 * chin length;
 * overall face length.
 
-Such measurements are processed instantly and locally for the Virtual Try-On. In the case of AR PD Meter, the derived technical data required to calculate the pupillary distance may be temporarily transmitted to the ARShades backend located in the European Union, solely to calculate and return the measurement result. It is not stored as a unique identifier, is not used for facial recognition and is discarded after processing. Any technical or session data retained for security, analytics, abuse prevention or service improvement is retained for a maximum of 14 months and thereafter aggregated or anonymised.
+Such measurements are processed instantly and locally for the Virtual Try-On. Any technical or session data retained for security, analytics, abuse prevention or service improvement is retained for a maximum of 14 months and thereafter aggregated or anonymised.
+
+### AR PD Meter measurement data
+
+AR PD Meter calculates pupillary distance on the user’s device, with or without a card. Camera images and the facial landmarks used for the calculation stay on the device.
+
+Spaarkly counts each measurement for the licence. The count record may include the measurement identifier and a code derived from the IP address. If you choose to send feedback, Spaarkly links it to the count using the measurement identifier.
+
+Together with the count, Spaarkly receives the result and technical session data, such as the measurement mode, reliability of the result, device type, operating system, browser and language. The service links these data to the session and uses them to check quality. These data do not include the user’s name or contact details. Section 6 sets out the retention periods.
+
+During a card-based measurement, the browser may save a technical marker in local storage to detect an interruption. The service removes it when processing finishes or, if interrupted, the next time the user opens the tool.
 
 ### Anonymous statistical data
 
@@ -165,7 +179,9 @@ The launch of an immersive experience from the catalogue (for example, VTO or VT
 
 ### Facial images or biometric data
 
-ARShades does not collect, store or process biometric identifiers or biometric information within the meaning of the GDPR or as defined by state laws such as BIPA, CUBI, CCPA or similar laws. The facial-measurement technology used by ARShades detects facial landmarks in order to overlay, position or render the eyewear and, for AR PD Meter, to calculate the pupillary distance, without generating or storing biometric identifiers. No facial templates, scans or unique identifiers are created, stored or transferred to our servers. Any derived technical data transmitted to the ARShades backend for AR PD Meter is used solely to return the measurement result and is discarded after processing.
+For Virtual Try-On, ARShades does not collect, store or process biometric identifiers or biometric information within the meaning of the GDPR or as defined by state laws such as BIPA, CUBI, CCPA or similar laws. The technology detects facial landmarks to position and render eyewear. No facial templates, scans or unique identifiers are created, stored or transferred to our servers.
+
+AR PD Meter processes the camera images and facial landmarks needed to calculate pupillary distance on the user’s device. The images and landmarks stay on the device. AR PD Meter does not use this information to identify the user or create a biometric profile linked to their identity.
 
 Where an ARShades experience includes the **VTO Explorer** module, the User may be asked to capture a limited number of images during the session. Such images are processed locally on the User’s device or on the device used for the experience in order to generate personalised catalogue previews and are not automatically uploaded to Spaarkly’s servers.
 
@@ -246,7 +262,9 @@ We adopt technical and organisational measures designed to prevent unauthorised 
 
 ## 6\. DATA COLLECTION AND RETENTION PERIOD
 
-* **Facial-measurement data** is collected locally on the User’s device for the Virtual Try-On and retained only for as long as necessary to provide the ARShades VTO services. For AR PD Meter, the derived technical data required to calculate the pupillary distance may be temporarily transmitted to the ARShades backend located in the EU, used solely to return the measurement result and discarded after processing.
+* **Facial-measurement data** is collected locally on the User’s device for the Virtual Try-On and retained only for as long as necessary to provide the ARShades VTO services.
+* **AR PD Meter session records**, with the result and technical data, are deleted within **14 months**.
+* The **AR PD Meter count record**, including any code derived from the IP address, is deleted within **14 months**.
 * **Session and device data** is stored on Spaarkly’s servers, located within the EU. **IP addresses are deleted and fully dissociated from all other data within 14 months**. Only aggregated and anonymised data is retained for statistical analysis.
 * **Public catalogue usage-measurement data (Campaign Catalogue)** is deleted after the daily statistical aggregation, as a rule within 48 hours of collection; thereafter, only aggregated and anonymous statistics are retained.
 * The retention period for personal data may be extended in exceptional cases, for example to comply with legal obligations or for fraud-prevention purposes.
@@ -553,12 +571,8 @@ Residents of these States enjoy rights similar to those provided under the **CCP
 
 #### 3\. Illinois (BIPA), Texas (CUBI), Washington (RCW 19.375)
 
-*  **Spaarkly does not collect biometric data** as defined by these laws.
-* ARShades processes only **mathematical facial-landmark points** for virtual try-on purposes and, through AR PD Meter, for pupillary-distance calculation, which:
-  *  **cannot be used to uniquely identify** a person;
-  * for the Virtual Try-On, are **processed locally on the User’s device** and never stored;
-  * for **AR PD Meter**, may be transmitted temporarily, as derived technical data not used to identify the User and not capable, on their own, of identifying the User, to the ARShades backend located in the European Union, used solely to return the measurement result and **discarded after processing**, without ever being stored;
-  *  **do not create a persistent identifier** linked to an individual.
+* For Virtual Try-On, Spaarkly does not collect biometric data as defined by these laws. Facial landmarks are processed locally to position eyewear. Virtual Try-On does not use them to identify the user or retain them.
+* For AR PD Meter, the images and facial landmarks stay on the device, where the measurement is calculated. The service does not use them to identify the user or link them to a biometric profile.
 
 #### 4\. Other U.S. States
 
@@ -573,19 +587,21 @@ We may request additional **identity-verification information**, for example dev
 
 #### Notice and consent specific to States with biometric legislation
 
-Although our technology does not collect or store biometric information as defined by law, we provide this additional notice and request explicit consent to the use of our virtual try-on and measurement technology.
+This section describes camera use in Virtual Try-On and AR PD Meter.
 
-**Before the experience begins, the User gives express consent—by ticking the relevant box accepting this Policy—to the use of the facial-detection technology as described in this Privacy Policy.**
+**Before Virtual Try-On begins, the User gives express consent—by ticking the relevant box accepting this Policy—to the use of the facial-detection technology as described in this Privacy Policy.**
 
-You may withdraw such consent at any time by ceasing to use the virtual try-on feature or by **disabling camera access** in your device settings.
+For AR PD Meter, selecting ‘Get started’ accepts the Terms. Your browser separately asks for camera permission. The images and facial landmarks stay on your device.
+
+You can stop the AR PD Meter measurement by closing it or revoking camera permission. For virtual try-on, you can turn off camera access in your settings.
 
 ### Data-retention requirements
 
 As stated in the main Policy:
 
 * any facial-measurement data is processed in real time and is never retained beyond the immediate session;
-* the derived technical data temporarily transmitted to the ARShades backend for AR PD Meter is used solely to return the measurement result and discarded after processing;
-* session and device data is anonymised and dissociated within 14 months.
+* AR PD Meter session records and the count record, including any code derived from the IP address, are deleted within 14 months, as set out in section 6.
+* other session and device data is anonymised and dissociated within 14 months.
 
 ### Data-breach notification obligations
 
@@ -595,7 +611,7 @@ Where required by law, Spaarkly will publish a **public notice** on its website 
 
 ### Data-transfer rules
 
-The technical and session data described in this Policy, including the derived technical data temporarily processed for AR PD Meter, is processed on servers located in the European Union (EU), where it receives the protections afforded by the GDPR.
+The technical and session data described in this Policy is processed on servers located in the European Union (EU), where it receives the protections afforded by the GDPR.
 
 This means that some data generated by use of the Services in the United States is processed in the EU. U.S. law does not restrict such transfers; the transferred data does not directly identify the User, is protected by appropriate technical and organisational measures and is discarded or anonymised in accordance with the terms of this Policy.
 
@@ -617,7 +633,7 @@ Users in **Canada** are protected by the **Personal Information Protection and E
 
 **Spaarkly operates in Canada and adheres to the PIPEDA principles**. Its **current data-processing model** is as follows:
 
-*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, derived technical data, not used to identify the User and not capable, on their own, of identifying the User, may be transmitted temporarily to the ARShades backend located in the European Union, used solely to return the measurement result and discarded after processing;
+*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, the measurement is calculated on the user’s device, where the camera images and facial landmarks remain;
 *  **no biometric or uniquely identifying data is collected**, nor names, contact details or user profiles;
 *  the **session and device data** (including the IP address) is stored on **servers located in the European Union** and anonymised within 14 months; any final photos requested by the User from in-store devices are deleted by the day following the session. This may involve a transfer of such data to the EU, with the safeguards described in the “International transfers” section of this Addendum.
 
@@ -661,7 +677,7 @@ PIPEDA requires that personal data be **retained only for as long as necessary**
 
 ### International transfers and compliance assurance
 
-The technical and session data described in this Policy, including the derived technical data temporarily processed for AR PD Meter, is processed on servers located in the European Union. This may involve a transfer of data outside Canada to the EU, a jurisdiction that ensures a high level of protection of personal data. Such data does not directly identify the User and is protected by contractual safeguards and appropriate technical and organisational measures, in accordance with PIPEDA’s Accountability principle.
+The technical and session data described in this Policy is processed on servers located in the European Union. This may involve a transfer of data outside Canada to the EU, a jurisdiction that ensures a high level of protection of personal data. Such data does not directly identify the User and is protected by contractual safeguards and appropriate technical and organisational measures, in accordance with PIPEDA’s Accountability principle.
 
 Should a Canadian authority require additional safeguards, Spaarkly will immediately adopt **all necessary compliance measures**, including:
 
@@ -682,7 +698,7 @@ Users in **Australia** and **New Zealand** are protected by the respective gener
 
 **Spaarkly operates in Australia and New Zealand and adheres to the principles set out in the privacy laws of those jurisdictions**. Its **current data-processing model** is as follows:
 
-*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, derived technical data, not used to identify the User and not capable, on their own, of identifying the User, may be transmitted temporarily to the ARShades backend located in the European Union, used solely to return the measurement result and discarded after processing;
+*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, the measurement is calculated on the user’s device, where the camera images and facial landmarks remain;
 *  **no biometric or uniquely identifying data is collected**, nor names, contact details or user profiles;
 *  the **session and device data** (including the IP address) is stored on **servers located in the European Union** and anonymised within 14 months; any final photos requested by the User from in-store devices are deleted by the day following the session. This may involve a transfer of such data to the EU, with the safeguards described in the “International transfers” section of this Addendum.
 
@@ -725,7 +741,7 @@ Both the **Australian Privacy Act** and the New Zealand **Privacy Act** require 
 
 ### International transfers and compliance assurance
 
-The technical and session data described in this Policy, including the derived technical data temporarily processed for AR PD Meter, is processed on servers located in the European Union. This may involve a transfer of data outside Australia or New Zealand to the EU, a jurisdiction that ensures a high level of protection of personal data. Such data does not directly identify the User and is protected by contractual safeguards and appropriate technical and organisational measures, in line with APP 8 in Australia and IPP 12 in New Zealand.
+The technical and session data described in this Policy is processed on servers located in the European Union. This may involve a transfer of data outside Australia or New Zealand to the EU, a jurisdiction that ensures a high level of protection of personal data. Such data does not directly identify the User and is protected by contractual safeguards and appropriate technical and organisational measures, in line with APP 8 in Australia and IPP 12 in New Zealand.
 
 Should an authority require additional safeguards, Spaarkly will immediately adopt **all necessary compliance measures**, including:
 
@@ -751,7 +767,7 @@ Users in the **Asia-Pacific region** are protected by various national general d
 
 **Spaarkly operates in the Asia-Pacific region and adheres to the principles established by the privacy laws of those jurisdictions**. Its **current data-processing model** is as follows:
 
-*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, derived technical data, not used to identify the User and not capable, on their own, of identifying the User, may be transmitted temporarily to the ARShades backend located in the European Union, used solely to return the measurement result and discarded after processing;
+*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, the measurement is calculated on the user’s device, where the camera images and facial landmarks remain;
 *  **no biometric or uniquely identifying data is collected**, nor names, contact details or user profiles;
 *  the **session and device data** (including the IP address) is stored on **servers located in the European Union** and anonymised within 14 months; any final photos requested by the User from in-store devices are deleted by the day following the session. This may involve a transfer of such data to the EU, with the safeguards described in the “International transfers” section of this Addendum.
 
@@ -803,7 +819,7 @@ Data-protection laws in the **Asia-Pacific region** generally require that perso
 
 ### International transfers and compliance assurance
 
-The technical and session data described in this Policy, including the derived technical data temporarily processed for AR PD Meter, is processed on servers located in the European Union. This may involve a transfer of data outside the User’s country to the EU, a jurisdiction that ensures a high level of protection of personal data. Such data does not directly identify the User and is protected by contractual safeguards and appropriate technical and organisational measures, so as to ensure a level of protection comparable to that required by the applicable local laws.
+The technical and session data described in this Policy is processed on servers located in the European Union. This may involve a transfer of data outside the User’s country to the EU, a jurisdiction that ensures a high level of protection of personal data. Such data does not directly identify the User and is protected by contractual safeguards and appropriate technical and organisational measures, so as to ensure a level of protection comparable to that required by the applicable local laws.
 
 Should an authority require additional safeguards, Spaarkly will immediately adopt **all necessary compliance measures**, including:
 
@@ -833,7 +849,7 @@ Users in **Brazil** and **Latin America** are protected by various national gene
 
 **Spaarkly operates in Latin America and adheres to the principles established by the privacy laws of those jurisdictions**. Its **current data-processing model** is as follows:
 
-*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, derived technical data, not used to identify the User and not capable, on their own, of identifying the User, may be transmitted temporarily to the ARShades backend located in the European Union, used solely to return the measurement result and discarded after processing;
+*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, the measurement is calculated on the user’s device, where the camera images and facial landmarks remain;
 *  **no biometric or uniquely identifying data is collected**, nor names, contact details or user profiles;
 *  the **session and device data** (including the IP address) is stored on **servers located in the European Union** and anonymised within 14 months; any final photos requested by the User from in-store devices are deleted by the day following the session. This may involve a transfer of such data to the EU, with the safeguards described in the “International transfers” section of this Addendum.
 
@@ -884,7 +900,7 @@ Data-protection laws in **Latin America** generally require that personal data b
 
 ### International transfers and compliance assurance
 
-The technical and session data described in this Policy, including the derived technical data temporarily processed for AR PD Meter, is processed on servers located in the European Union. This may involve a transfer of data outside the User’s country to the EU, a jurisdiction that ensures a high level of protection of personal data. Such data does not directly identify the User and is protected by contractual safeguards and appropriate technical and organisational measures, so as to ensure a level of protection comparable to that required by the applicable local laws.
+The technical and session data described in this Policy is processed on servers located in the European Union. This may involve a transfer of data outside the User’s country to the EU, a jurisdiction that ensures a high level of protection of personal data. Such data does not directly identify the User and is protected by contractual safeguards and appropriate technical and organisational measures, so as to ensure a level of protection comparable to that required by the applicable local laws.
 
 Should an authority require additional safeguards, Spaarkly will immediately adopt **all necessary compliance measures**, including:
 
@@ -911,7 +927,7 @@ Users in **Japan** are protected by the **Act on the Protection of Personal Info
 
 **Spaarkly operates in Japan and adheres to the principles established by the APPI**. Its **current data-processing model** is as follows:
 
-*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, derived technical data, not used to identify the User and not capable, on their own, of identifying the User, may be transmitted temporarily to the ARShades backend located in the European Union, used solely to return the measurement result and discarded after processing;
+*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, the measurement is calculated on the user’s device, where the camera images and facial landmarks remain;
 *  **no biometric or uniquely identifying data is collected**, nor names, contact details or user profiles;
 *  the **session and device data** (including the IP address) is stored on **servers located in the European Union** and anonymised within 14 months; any final photos requested by the User from in-store devices are deleted by the day following the session. This may involve a transfer of such data to the EU, with the safeguards described in the “International transfers” section of this Addendum.
 
@@ -960,7 +976,7 @@ The APPI requires business operators to **establish security-control measures** 
 
 ### International transfers and compliance assurance
 
-The technical and session data described in this Policy, including the derived technical data temporarily processed for AR PD Meter, is processed on servers located in the European Union. This may involve a transfer of data outside Japan to the EU. The EU is designated by the Personal Information Protection Commission (PPC) as a jurisdiction with equivalent standards of personal-data protection, by virtue of the 2019 EU-Japan mutual adequacy recognition: transfers to the EU are therefore permitted under Article 28 of the APPI.
+The technical and session data described in this Policy is processed on servers located in the European Union. This may involve a transfer of data outside Japan to the EU. The EU is designated by the Personal Information Protection Commission (PPC) as a jurisdiction with equivalent standards of personal-data protection, by virtue of the 2019 EU-Japan mutual adequacy recognition: transfers to the EU are therefore permitted under Article 28 of the APPI.
 
 Should the PPC require additional safeguards, Spaarkly will immediately adopt **all necessary compliance measures**, including:
 
@@ -984,7 +1000,7 @@ Users in **China** are protected by the **Personal Information Protection Law (P
 
 **Spaarkly operates in China and adheres to the PIPL principles**. Its current processing model is as follows:
 
-*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, derived technical data, not used to identify the User and not capable, on their own, of identifying the User, may be transmitted temporarily to the ARShades backend located in the European Union, used solely to return the measurement result and discarded after processing;
+*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, the measurement is calculated on the user’s device, where the camera images and facial landmarks remain;
 *  **no collection of biometric or sensitive data**: Spaarkly does not collect biometric identifiers, real names, contact details or other data that uniquely identifies the user;
 *  the **session and device data** (including the IP address) is stored on **servers located in the European Union** and anonymised within 14 months.
 
@@ -1025,7 +1041,7 @@ In the event of a **data breach that may cause significant harm**, Spaarkly will
 
 ### International transfers and compliance assurance
 
-The technical and session data described in this Policy, including the derived technical data temporarily processed for AR PD Meter, is processed on servers located in the European Union. For users in China, this may constitute a cross-border provision of personal information under the PIPL. Such data is limited to the minimum necessary, does not allow the User to be directly identified and is discarded or anonymised in accordance with the terms of this Policy.
+The technical and session data described in this Policy is processed on servers located in the European Union. For users in China, this may constitute a cross-border provision of personal information under the PIPL. Such data is limited to the minimum necessary, does not allow the User to be directly identified and is discarded or anonymised in accordance with the terms of this Policy.
 
 To the extent that the PIPL requires specific measures for such flows, or should a Chinese authority require additional safeguards, Spaarkly will immediately adopt **all necessary compliance measures** to ensure continued compliance with the PIPL, including:
 
@@ -1043,7 +1059,7 @@ Users in **South Africa** are protected by the **Protection of Personal Informat
 
 **Spaarkly operates in South Africa and complies with the POPIA principles**. Its current processing model is as follows:
 
-*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, derived technical data, not used to identify the User and not capable, on their own, of identifying the User, may be transmitted temporarily to the ARShades backend located in the European Union, used solely to return the measurement result and discarded after processing;
+*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, the measurement is calculated on the user’s device, where the camera images and facial landmarks remain;
 *  **no biometric or uniquely identifying data is collected**, nor names, contact details or user profiles;
 *  the **session and device data** (including the IP address) is stored on **servers located in the European Union** and anonymised within 14 months; any final photos requested by the User from in-store devices are deleted by the day following the session. This may involve a transfer of such data to the EU, with the safeguards described in the “International transfers” section of this Addendum.
 
@@ -1079,7 +1095,7 @@ In the event of a **data breach that may cause significant harm**, Spaarkly will
 
 ### International transfers and compliance assurance
 
-The technical and session data described in this Policy, including the derived technical data temporarily processed for AR PD Meter, is processed on servers located in the European Union. This may involve a transfer of data outside South Africa to the EU, in accordance with Section 72 of POPIA, which permits transfers to recipients subject to rules that ensure a substantially similar level of protection: the GDPR satisfies that standard. Such data does not directly identify the User and is protected by contractual safeguards and appropriate technical and organisational measures.
+The technical and session data described in this Policy is processed on servers located in the European Union. This may involve a transfer of data outside South Africa to the EU, in accordance with Section 72 of POPIA, which permits transfers to recipients subject to rules that ensure a substantially similar level of protection: the GDPR satisfies that standard. Such data does not directly identify the User and is protected by contractual safeguards and appropriate technical and organisational measures.
 
 Should a South African authority require additional safeguards, Spaarkly will immediately adopt **all necessary compliance measures**, including:
 
@@ -1097,7 +1113,7 @@ Users in **India** are protected by the **Digital Personal Data Protection Act (
 
 **Spaarkly operates in India and adheres to the DPDP principles**. Its **current data-processing model** is as follows:
 
-*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, derived technical data, not used to identify the User and not capable, on their own, of identifying the User, may be transmitted temporarily to the ARShades backend located in the European Union, used solely to return the measurement result and discarded after processing;
+*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, the measurement is calculated on the user’s device, where the camera images and facial landmarks remain;
 *  **no biometric or uniquely identifying data is collected**, nor names, contact details or user profiles;
 *  the **session and device data** (including the IP address) is stored on **servers located in the European Union** and anonymised within 14 months; any final photos requested by the User from in-store devices are deleted by the day following the session. This may involve a transfer of such data to the EU, with the safeguards described in the “International transfers” section of this Addendum.
 
@@ -1130,7 +1146,7 @@ The **DPDP Act** requires that personal data be **retained only for as long as n
 
 ### International transfers and compliance assurance
 
-The technical and session data described in this Policy, including the derived technical data temporarily processed for AR PD Meter, is processed on servers located in the European Union. This may involve a transfer of data outside India to the EU. The DPDP permits the transfer of personal data to countries not restricted by the Central Government; the European Union is not currently subject to any such restriction. Such data does not directly identify the User and is protected by contractual safeguards and appropriate technical and organisational measures.
+The technical and session data described in this Policy is processed on servers located in the European Union. This may involve a transfer of data outside India to the EU. The DPDP permits the transfer of personal data to countries not restricted by the Central Government; the European Union is not currently subject to any such restriction. Such data does not directly identify the User and is protected by contractual safeguards and appropriate technical and organisational measures.
 
 Should an Indian authority require additional safeguards, Spaarkly will immediately adopt **all necessary compliance measures**, including:
 
@@ -1153,7 +1169,7 @@ Users in the **Middle East** are protected by various national data-protection l
 
 **Spaarkly operates in the Middle East and complies with the applicable data-protection laws**. Its **current data-processing model** is as follows:
 
-*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, derived technical data, not used to identify the User and not capable, on their own, of identifying the User, may be transmitted temporarily to the ARShades backend located in the European Union, used solely to return the measurement result and discarded after processing;
+*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, the measurement is calculated on the user’s device, where the camera images and facial landmarks remain;
 *  **no biometric or uniquely identifying data is collected**, nor names, contact details or user profiles;
 *  the **session and device data** (including the IP address) is stored on **servers located in the European Union** and anonymised within 14 months; any final photos requested by the User from in-store devices are deleted by the day following the session. This may involve a transfer of such data to the EU, with the safeguards described in the “International transfers” section of this Addendum.
 
@@ -1193,7 +1209,7 @@ Middle East data-protection laws require that personal data be **retained only f
 
 ### International transfers and compliance assurance
 
-The technical and session data described in this Policy, including the derived technical data temporarily processed for AR PD Meter, is processed on servers located in the European Union. This may involve a transfer of data outside the User’s country to the EU, a jurisdiction that ensures a high level of protection of personal data and is recognised as adequate by several laws in the region (for example, under the DIFC Data Protection Law). Such data does not directly identify the User and is protected by contractual safeguards and appropriate technical and organisational measures.
+The technical and session data described in this Policy is processed on servers located in the European Union. This may involve a transfer of data outside the User’s country to the EU, a jurisdiction that ensures a high level of protection of personal data and is recognised as adequate by several laws in the region (for example, under the DIFC Data Protection Law). Such data does not directly identify the User and is protected by contractual safeguards and appropriate technical and organisational measures.
 
 Should a Middle East authority require additional safeguards, Spaarkly will immediately adopt **all necessary compliance measures**, including:
 
@@ -1211,7 +1227,7 @@ Users in **countries not expressly covered by the preceding sections** are prote
 
 **Spaarkly operates globally and complies with internationally recognised data-protection principles**. Its **current data-processing model** is as follows:
 
-*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, derived technical data, not used to identify the User and not capable, on their own, of identifying the User, may be transmitted temporarily to the ARShades backend located in the European Union, used solely to return the measurement result and discarded after processing;
+*  the **facial data** used for the Virtual Try-On is processed **locally on the device** and is not stored; for **AR PD Meter**, the measurement is calculated on the user’s device, where the camera images and facial landmarks remain;
 *  **no biometric or uniquely identifying data is collected**, nor names, contact details or user profiles;
 *  the **session and device data** (including the IP address) is stored on **servers located in the European Union** and anonymised within 14 months; any final photos requested by the User from in-store devices are deleted by the day following the session. This may involve a transfer of such data to the EU, with the safeguards described in the “International transfers” section of this Addendum.
 
@@ -1247,7 +1263,7 @@ As Spaarkly **does not collect users’ contact information**, individual notifi
 
 ### International Data Transfers and Compliance Assurance
 
-The technical and session data described in this Policy, including the derived technical data temporarily processed for AR PD Meter, is processed on servers located in the European Union. This may involve a transfer of data outside the User’s country to the EU, a jurisdiction that ensures a high level of protection of personal data. Such data does not directly identify the User and is protected by contractual safeguards and appropriate technical and organisational measures.
+The technical and session data described in this Policy is processed on servers located in the European Union. This may involve a transfer of data outside the User’s country to the EU, a jurisdiction that ensures a high level of protection of personal data. Such data does not directly identify the User and is protected by contractual safeguards and appropriate technical and organisational measures.
 
 Should a regulatory authority require additional safeguards, the company will immediately adopt all necessary compliance measures, including:
 
